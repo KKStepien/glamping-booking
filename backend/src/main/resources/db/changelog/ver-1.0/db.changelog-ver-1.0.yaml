@@ -1,0 +1,47 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-extensions
+      author: karolina
+      changes:
+        - sql:
+            sql: CREATE EXTENSION IF NOT EXISTS citext;
+
+  - changeSet:
+      id: 002-create-users
+      author: karolina
+      changes:
+        - sqlFile:
+            path: 002-create-users.sql
+            relativeToChangelogFile: true
+
+  - changeSet:
+      id: 003-create-roles
+      author: karolina
+      changes:
+        - sqlFile:
+            path: 003-create-roles.sql
+            relativeToChangelogFile: true
+
+  - changeSet:
+      id: 004-create-user-roles
+      author: karolina
+      changes:
+        - sqlFile:
+            path: 004-create-user-roles.sql
+            relativeToChangelogFile: true
+
+  - changeSet:
+      id: 005-create-glamping_units
+      author: karolina
+      changes:
+        - sqlFile:
+            path: 005-create-glamping_units.sql
+            relativeToChangelogFile: true
+
+  - changeSet:
+      id: 006-create-bookings
+      author: karolina
+      changes:
+        - sqlFile:
+            path: 006-create-bookings.sql
+            relativeToChangelogFile: true

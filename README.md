@@ -1,9 +1,6 @@
-
 # Glamping Booking – Backend
 
 Holiday cabin reservation system.
-
----
 
 ## Requirements
 
@@ -11,8 +8,6 @@ Holiday cabin reservation system.
 * Maven 3.9+
 * Docker Desktop (running)
 * Windows 10/11 (PowerShell)
-
----
 
 ## Environment Variables
 
@@ -30,8 +25,6 @@ POSTGRES_PASSWORD=change_me
 ```
 
 The `.env` file is not committed to the repository.
-
----
 
 ## Run Database (DEV)
 
@@ -53,9 +46,6 @@ Database is available at:
 localhost:5434
 ```
 
----
-
-
 ## Run Backend
 
 ### IntelliJ IDEA
@@ -70,8 +60,6 @@ POSTGRES_USER=change_me;POSTGRES_PASSWORD=change_me
 ```
 * Run `BackendApplication`
 
----
-
 ## Swagger (API Documentation)
 
 After starting the application:
@@ -80,12 +68,13 @@ After starting the application:
 http://localhost:8080/swagger-ui.html
 ```
 
----
-
+## Tests
+Integration tests use Testcontainers with PostgreSQL.
+Docker Desktop must be installed and running.
 
 ## Troubleshooting
 
-### ❗ Port 5434 already in use
+### Port 5434 already in use
 
 Change the port in `docker-compose.yml`:
 
@@ -96,9 +85,7 @@ ports:
 
 Update the port in `application-dev.yml` accordingly.
 
----
-
-### ❗ Reset Database
+### Reset Database
 
 ```powershell
 docker compose down -v
@@ -106,4 +93,3 @@ docker compose up -d
 ```
 
 This removes the volume and creates a clean database instance.
-
