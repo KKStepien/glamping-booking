@@ -1,3 +1,6 @@
 databaseChangeLog:
   - include:
       file: db/changelog/ver-1.0/db.changelog-ver-1.0.yaml
+  - include:
+      file: db/changelog/seed/001-dev-seed.sql
+      context: dev
